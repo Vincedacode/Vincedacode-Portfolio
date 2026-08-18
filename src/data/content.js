@@ -7,8 +7,7 @@ export const profile = {
 
   roles: [
     "Frontend Developer",
-    "React Developer",
-    "JavaScript Developer",
+    "Fullstack Developer",
   ],
 
   location: "Lagos, Nigeria",
@@ -33,14 +32,14 @@ export const about = {
   heading: "A little about me",
 
   paragraphs: [
-    "I'm a frontend developer focused on building responsive, interactive, and user-friendly web applications. I enjoy turning ideas and designs into clean interfaces using React, JavaScript, HTML, and CSS.",
+    "I'm a frontend developer with 1 year of hands-on software development experience, focused on building responsive, interactive, and user-friendly web applications. I enjoy turning ideas and designs into clean interfaces using React, JavaScript, HTML, and CSS.",
 
-    "I'm also building my backend knowledge with Java and Spring Boot, which helps me understand how frontend applications connect with APIs, databases, and real-world systems. I enjoy learning by building practical projects and continuously improving my development skills.",
+    "I've developed projects ranging from real-time task management applications to interactive web tools, working with technologies such as Firebase, REST APIs, and modern frontend frameworks. I'm continuously improving my skills by building practical projects and learning how to create better user experiences.",
   ],
 
   stats: [
-    { label: "Frontend Projects", value: "10+" },
-    { label: "Technologies", value: "10+" },
+    { label: "Years of Experience", value: "1+" },
+    { label: "Frontend Projects", value: "5+" },
     { label: "Development Focus", value: "Frontend" },
   ],
 };
