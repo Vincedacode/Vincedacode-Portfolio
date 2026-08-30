@@ -47,6 +47,16 @@ export const about = {
 export const projects = [
 
   {
+  title: "ToolirX",
+  year: "2026",
+  description:
+    "A developer utility platform providing practical tools for working with JSON, JWTs, regex, timestamps, and other common development tasks, with Firebase authentication and cloud-synced user data.",
+  tags: ["React", "TypeScript", "Firebase", "Firestore", "Vite"],
+  link: "https://toolir-x.vercel.app/",
+  featured: true,
+},
+
+  {
   title: "Kanban Flow",
   year: "2026",
   description:
